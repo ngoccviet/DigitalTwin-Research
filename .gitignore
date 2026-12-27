@@ -1,0 +1,14 @@
+**/Library/
+**/Temp/
+**/Logs/
+**/obj/
+**/bin/
+**/node_modules/
+**/venv/
+**/.vs/
+**/UserSettings/
+**/__pycache__/
+*.user
+.env
+.env.*
+!.env.example

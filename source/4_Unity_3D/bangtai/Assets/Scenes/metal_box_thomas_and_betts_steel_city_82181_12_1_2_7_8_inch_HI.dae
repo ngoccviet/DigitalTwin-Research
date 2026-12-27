@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2008/03/COLLADASchema" version="1.5.0">
+  <asset>
+    <contributor>
+      <author>US</author>
+      <authoring_tool>PARTdataManager - 3Dfindit by CADENAS</authoring_tool>
+    </contributor>
+    <created>2026-04-30T11:25:11Z</created>
+    <modified>2026-04-30T11:25:11Z</modified>
+    <unit meter="0.0254" name="inches"/>
+  </asset>
+  <library_materials>
+    <material id="Nr10000082_0Mat0" name="Nr10000082_0Mat0">
+      <instance_effect url="#Nr10000082_0Mat0-eff"/>
+    </material>
+    <material id="Nr10000082_0Mat1" name="Nr10000082_0Mat1">
+      <instance_effect url="#Nr10000082_0Mat1-eff"/>
+    </material>
+  </library_materials>
+  <library_effects>
+    <effect id="Nr10000082_0Mat0-eff" name="Nr10000082_0Mat0">
+      <profile_COMMON>
+        <technique sid="common">
+          <phong>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.364706 0.364706 0.360784 1</color>
+            </diffuse>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="Nr10000082_0Mat1-eff" name="Nr10000082_0Mat1">
+      <profile_COMMON>
+        <technique sid="common">
+          <phong>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.364706 0.364706 0.360784 1</color>
+            </diffuse>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_geometries>
+    <geometry id="_metal_box_thomas10000082_0-obj" name="_metal_box_thomas">
+      <mesh>
+        <source id="_metal_box_thomas10000082_0-vertex">
+          <float_array id="_metal_box_thomas10000082_0-vertex-array" count="48">2.5 -2.88 -2.5 -2.5 -2.88 -2.5 2.5 -2.88 2.5 -2.5 -2.88 2.5 2.41 0 2.41 -2.41 0 -2.41 2.41 0 -2.41 -2.41 0 2.41 2.5 0 2.5 -2.5 0 -2.5 2.5 0 -2.5 -2.5 0 2.5 2.41 -2.79 2.41 -2.41 -2.79 2.41 2.41 -2.79 -2.41 -2.41 -2.79 -2.41 </float_array>
+          <technique_common>
+            <accessor source="#_metal_box_thomas10000082_0-vertex-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="_metal_box_thomas10000082_0-normal">
+          <float_array id="_metal_box_thomas10000082_0-normal-array" count="18">-1 0 0 1 0 0 0 -1 0 0 1 0 0 0 1 0 0 -1 </float_array>
+          <technique_common>
+            <accessor source="#_metal_box_thomas10000082_0-normal-array" count="6" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="_metal_box_thomas10000082_0-vertex-obj">
+          <input semantic="POSITION" source="#_metal_box_thomas10000082_0-vertex"/>
+        </vertices>
+        <triangles material="Nr10000082_0Mat1" count="56">
+          <input semantic="VERTEX" source="#_metal_box_thomas10000082_0-vertex-obj" offset="0"/>
+          <input semantic="NORMAL" source="#_metal_box_thomas10000082_0-normal" offset="1"/>
+          <p>13 1 15 1 7 1 5 1 7 1 15 1 3 0 11 0 1 0 9 0 1 0 11 0 12 5 13 5 4 5 7 5 4 5 13 5 2 4 8 4 3 4 11 4 3 4 8 4 14 0 12 0 6 0 4 0 6 0 12 0 0 1 10 1 2 1 8 1 2 1 10 1 6 3 4 3 10 3 10 3 5 3 6 3 4 3 7 3 8 3 8 3 10 3 4 3 9 3 7 3 5 3 5 3 10 3 9 3 11 3 8 3 7 3 7 3 9 3 11 3 15 4 14 4 5 4 6 4 5 4 14 4 0 2 2 2 1 2 3 2 1 2 2 2 10 5 0 5 9 5 1 5 9 5 0 5 12 3 14 3 13 3 15 3 13 3 14 3 13 1 15 1 7 1 5 1 7 1 15 1 3 0 11 0 1 0 9 0 1 0 11 0 12 5 13 5 4 5 7 5 4 5 13 5 2 4 8 4 3 4 11 4 3 4 8 4 14 0 12 0 6 0 4 0 6 0 12 0 0 1 10 1 2 1 8 1 2 1 10 1 6 3 4 3 10 3 10 3 5 3 6 3 4 3 7 3 8 3 8 3 10 3 4 3 9 3 7 3 5 3 5 3 10 3 9 3 11 3 8 3 7 3 7 3 9 3 11 3 15 4 14 4 5 4 6 4 5 4 14 4 0 2 2 2 1 2 3 2 1 2 2 2 10 5 0 5 9 5 1 5 9 5 0 5 12 3 14 3 13 3 15 3 13 3 14 3 </p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="_metal_box_thomas10000082_0-con">
+      <convex_mesh convex_hull_of="#_metal_box_thomas10000082_0-obj"/>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="VisualSceneNode">
+      <node id="_metal_box_thomas10000082_0" name="_metal_box_thomas10000082_0" type="NODE">
+        <instance_geometry url="#_metal_box_thomas10000082_0-obj">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="Nr10000082_0Mat0" target="#Nr10000082_0Mat0"/>
+              <instance_material symbol="Nr10000082_0Mat1" target="#Nr10000082_0Mat1"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#VisualSceneNode"/>
+  </scene>
+</COLLADA>
