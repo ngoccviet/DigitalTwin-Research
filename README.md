@@ -1,10 +1,9 @@
 # Digital Twin cho dây chuyền sản xuất mini
 
-Đề tài nghiên cứu khoa học sinh viên năm học 2025–2026 của Trường Đại học Giao thông Vận tải, Phân hiệu tại TP. Hồ Chí Minh. Hệ thống mô phỏng dây chuyền phân loại sản phẩm mini, tích hợp PLC Siemens S7-1200 và IoT.
+Đề tài nghiên cứu khoa học sinh viên năm học 2025–2026. Hệ thống mô phỏng dây chuyền phân loại sản phẩm mini, tích hợp PLC Siemens S7-1200 và IoT.
 
 ## Thành phần
 
-- `reports/` — Báo cáo Word, PDF và slide EUREKA 2026. Mã số sinh viên đã được che trong bản chia sẻ.
 - `source/1_DataBase/` — Script tạo cơ sở dữ liệu SQL Server.
 - `source/2_CSharp_Gateway/` — Gateway C# kết nối PLC và cung cấp API.
 - `source/3_Python_ML/` — Dịch vụ Flask và các chức năng học máy.
